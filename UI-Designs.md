@@ -1,2 +1,2 @@
 Image:
-[[blob/master/images/UMLdiagrams.pdf]]
+[[images/UMLdiagrams.pdf]]
