@@ -17,9 +17,10 @@ Card:
 As a user I would like to be able to decide what to do with my cards so that I can advance the game.
 
 Conversation:
+The three main options, other than split hand, are hit, stay, and fold. When the user hits, they will be given another card, and their count will be incremented according to the card's value. When the user stays, this should allow the dealer to play to determine who wins. If the user folds, the user should lose, and the round should be ended instantly.
 
 Confirmation:
-
+This story will be complete when all three functions work. This means when the user hits, they are given another card, when they stay, the dealer plays, and when they fold, the round ends.
 
 
 Story 2: Natasha - Split hand
