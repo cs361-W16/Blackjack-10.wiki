@@ -44,11 +44,13 @@ Confirmation:
 Story 4: Cody - dealer functionality
 -----------------------
 Card:
-As a user I woud like to be able to play against the dealer so that there is an element of competition and difficulty.
+As a user I would like to be able to play against the dealer so that there is an element of competition and difficulty.
 
 Conversation:
+Well you can play blackjack without a dealer, but it's not really that fun. It should not be that hard to add dealer functionality to the game, because we can just treat it like another hand and compare it to the player. There is an added twist where the first dealer card isn't shown, but since it's only one card, we can throw in some small conditional.
 
 Confirmation:
+The dealer's hand should be viewable to the player and should be adding cards every time the user hits. After the user folds, the dealer should reveal their hidden card and the dealer's score should be compared to the user and taken into account when wins and losses are calculated.
 
 Story 5: Nawaf - winning & losing
 -----------------------
