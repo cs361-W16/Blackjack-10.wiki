@@ -55,8 +55,10 @@ The dealer's hand should be viewable to the player and should be adding cards ev
 Story 5: Nawaf - winning & losing
 -----------------------
 Card:
-As a user I would like to be able to win and lose so that I can win or lose the money that I bet.
+As a user, I would like to be able to win and lose so that I can win or lose the money that I bet.
 
 Conversation:
+Playing blackjack is a lot of fun, but what is the point of playing without winning or losing. Adding the winning and losing functionality help determine whether the user wins or lose and then that will determine if they get more money or lose some.
 
 Confirmation:
+The dealer start the game and deal card to the user and the game keeps going until the user click on stand or get over 21 on their hand. If they click on the stand then the value of their hand get compared with what the dealer have and whoever have the highest number that is either equal to 21 or bellow then that how the winner will be determined. 
