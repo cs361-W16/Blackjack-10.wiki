@@ -37,9 +37,9 @@ Story 3: Charles - card by card betting, double down, anti
 Card:
 As a user I would like to be able to have a betting aspect to the game so that I can immerse myself in the game.
 
-Conversation:
+Conversation: player must be able to anti a bet of $2 to begin each round of the game. in addition, the player must be able to raise the initial bet after receiving their first two cards, and each time after the first two that they receive a card without busting. Lastly, the player must be able to choose to "double down", meaning that they will receive one more card and then stay, and in return their current bet will be doubled.
 
-Confirmation:
+Confirmation: this task will be complete once three things are able to happen: first, the player is able to raise the bet at each appropriate time (each time cards are received without busting). Second, the player is able to bet the initial bet of $2 to start the next round of blackjack. Third, when the player is able to choose to double down whenever they want to.
 
 Story 4: Cody - dealer functionality
 -----------------------
