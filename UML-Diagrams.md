@@ -11,4 +11,4 @@ Initial Proposal UML done without website: (http://web.engr.oregonstate.edu/~hol
 
 Final UML Diagram
 
-![](http://web.engr.oregonstate.edu/~henninch/FinalUML.PNG)
+![](http://web.engr.oregonstate.edu/~henninch/FINALUML.PNG)
